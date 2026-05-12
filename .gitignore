@@ -1,0 +1,41 @@
+# 環境和配置
+config.local.py
+.env
+.env.local
+
+# API Keys（絕不上傳！）
+API_KEY*
+*.key
+*.pem
+
+# 個人照片數據（重要）
+/analysis/
+*.md
+!README.md
+!docs/**/*.md
+!examples/**/*.md
+
+progress.json
+progress_wife.json
+daily_log.txt
+launchd_*.log
+wake_scheduler_*.log
+
+# 系統文件
+.DS_Store
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# 編輯器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 本地測試
+test_*.py
+.pytest_cache/
